@@ -1,0 +1,183 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #f0ede8;
+  color: #111;
+  font-weight: 300;
+}
+
+/* CONTAINER */
+
+.container {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 40px 20px 60px 20px;
+}
+
+/* CARDS */
+
+.card {
+  background: white;
+  padding: 50px;
+  margin-bottom: 24px;
+  border-radius: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.07);
+}
+
+.card-dark {
+  background: #1a1a1a;
+  color: white;
+  text-align: center;
+  padding: 70px 50px;
+}
+
+.card-contact {
+  background: #f5f5e8;
+  text-align: center;
+}
+
+/* BADGE */
+
+.badge {
+  display: inline-block;
+  border: 1px solid #f5c400;
+  color: #f5c400;
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  padding: 8px 18px;
+  border-radius: 100px;
+  margin-bottom: 24px;
+}
+
+/* TITRES */
+
+h1 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 90px;
+  line-height: 0.95;
+  margin-bottom: 16px;
+  color: white;
+  letter-spacing: 2px;
+}
+
+.accent {
+  color: #f5c400;
+}
+
+.tagline {
+  font-size: 15px;
+  color: #888;
+  margin-bottom: 32px;
+  line-height: 1.6;
+}
+
+h2 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 42px;
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+  color: #111;
+}
+
+h2.white {
+  color: white;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 12px;
+}
+
+/* LABEL */
+
+.label {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #999;
+  margin-bottom: 12px;
+}
+
+.label-yellow {
+  color: #f5c400;
+}
+
+/* BOUTONS */
+
+.btn {
+  display: inline-block;
+  background: #f5c400;
+  color: #111;
+  text-decoration: none;
+  padding: 14px 32px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.btn-dark {
+  background: #1a1a1a;
+  color: white;
+  margin-top: 20px;
+  border-radius: 6px;
+}
+
+/* EXPERTISE LIST */
+
+.expertise-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  margin-top: 24px;
+}
+
+.expertise-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.num {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 40px;
+  color: #f5c400;
+  flex-shrink: 0;
+  line-height: 1;
+  margin-top: 2px;
+}
+
+.expertise-item strong {
+  display: block;
+  font-size: 16px;
+  font-weight: 500;
+  color: white;
+  margin-bottom: 6px;
+}
+
+.expertise-item p {
+  font-size: 14px;
+  color: #888;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  padding: 24px;
+  font-size: 12px;
+  color: #bbb;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
